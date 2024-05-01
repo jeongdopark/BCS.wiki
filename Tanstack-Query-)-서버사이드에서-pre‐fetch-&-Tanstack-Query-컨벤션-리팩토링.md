@@ -49,8 +49,8 @@ hooks 폴더 하위에 mutation과 query 폴더를 위치시켜 각각 useMutati
 
 hooks 하위에 서비스 별로 폴더를 구성하였고, 각 폴더 하위에는 다음과 같이 세 가지의 파일로 구성하였습니다.<br/> 
 - ~Service.ts : API 호출 함수
-- queries.ts
-- use~Service.ts
+- queries.ts : Query Key와 Query Option 관리
+- use~Service.ts : useQuery, useMutation 관련 함수 관리
 
 ### 1. **~Service : API 호출 함수**
 
