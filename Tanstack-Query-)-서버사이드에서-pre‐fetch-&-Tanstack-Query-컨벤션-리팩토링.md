@@ -73,3 +73,6 @@ Query Key 관리에 대해 [메인테이너 분의 블로그 글](https://tkdodo
 
 <img width="932" alt="CleanShot 2024-05-01 at 14 13 31@2x" src="https://github.com/jeongdopark/BCS/assets/72500346/7fe8a851-cb2e-4abd-9b84-7d6c377d5fec">
 
+
+각 서비스별로 관리함으로써 파일에 접근성과 유지보수 측면에 이점이 있었고,
+Factory를 형태로 Query Key를 관리함으로써 휴먼에러 방지, 유지보수 측면의 이점과 선언적 프로그래밍의 장점을 얻을 수 있었습니다.
